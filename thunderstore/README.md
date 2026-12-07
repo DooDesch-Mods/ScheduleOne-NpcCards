@@ -9,7 +9,7 @@
 
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/npc-cards.svg)](https://polyfill.doomods.com/mod/npc-cards)
 
-[![MLVScan NpcCards.dll](https://mlvscan.com/attestations/att_XE0n6sMAksDTb5M4xpEYWV1R/badge.svg)](https://mlvscan.com/attestations/att_XE0n6sMAksDTb5M4xpEYWV1R)
+[![MLVScan NpcCards.dll](https://mlvscan.com/attestations/att_4K-Zwfh9DQgq1Q81rIVPW1yb/badge.svg)](https://mlvscan.com/attestations/att_4K-Zwfh9DQgq1Q81rIVPW1yb)
 
 > Add new NPCs in one click. Browse the NPCs other players built on [NPC Vault](https://personify.doomods.com) and
 > install them from your phone. Every card is a full NPC with
