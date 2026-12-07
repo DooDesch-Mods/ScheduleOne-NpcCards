@@ -5,8 +5,8 @@
   "description": "Add new NPCs in one click. Browse player-made NPCs from NPC Vault on your phone and install them. Every card is a full NPC with look, schedule and role.",
   "dependencies": [
     "LavaGang-MelonLoader-0.7.3",
-    "DooDesch-Sideload-1.36.0",
-    "DooDesch-Personnel-2.5.0"
+    "DooDesch-Sideload-1.37.0",
+    "DooDesch-Personnel-2.9.2"
   ],
   "contributors": [ "DooDesch" ]
 }

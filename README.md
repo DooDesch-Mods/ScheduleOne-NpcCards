@@ -13,11 +13,11 @@
 > look, schedule and role. Import downloaded card PNGs, send cards from the website to your game. Needs
 > [Personnel](https://www.nexusmods.com/schedule1/mods/2275).
 
-![Version](https://img.shields.io/badge/version-1.0.1-blue)
+![Version](https://img.shields.io/badge/version-1.4.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
-![Sideload](https://img.shields.io/badge/Sideload-1.36.0+-yellow)
-![Personnel](https://img.shields.io/badge/Personnel-2.5.0+-yellow)
+![Sideload](https://img.shields.io/badge/Sideload-1.37.0+-yellow)
+![Personnel](https://img.shields.io/badge/Personnel-2.9.2+-yellow)
 ![SideHustle](https://img.shields.io/badge/Side%20Hustle-optional-lightgrey)
 
 ![NPC Cards](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-NpcCards/main/docs/img/header.jpg)
@@ -75,14 +75,14 @@ Install from the [Thunderstore page](https://thunderstore.io/c/schedule-i/p/DooD
 ## Requirements
 
 - MelonLoader 0.7.3+
-- [Sideload](https://www.nexusmods.com/schedule1/mods/2360) 1.36.0+
-- [Personnel](https://www.nexusmods.com/schedule1/mods/2275) 2.5.0+
+- [Sideload](https://www.nexusmods.com/schedule1/mods/2360) 1.37.0+
+- [Personnel](https://www.nexusmods.com/schedule1/mods/2275) 2.9.2+
 - [S1API](https://thunderstore.io/c/schedule-i/p/ifBars/S1API_Forked/) (Personnel needs it to bring NPCs into the game)
 - [Side Hustle](https://www.nexusmods.com/schedule1/mods/2232) (optional, for the menu gamemode)
 
 ## Languages
 
-English and German. Your own translation goes to `UserData/DooDesch/Localization/NpcCards/<code>.json`; the
+English, German, French, Spanish, Italian, Portuguese, Japanese and Chinese. The mod follows the game language (0.4.8) or your system language. Your own translation goes to `UserData/DooDesch/Localization/NpcCards/<code>.json`; the
 setting "Language" in the "DooDesch" preferences category picks the language.
 
 ## Community

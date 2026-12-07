@@ -16,11 +16,11 @@
 > look, schedule and role. Import downloaded card PNGs, send cards from the website to your game. Needs
 > [Personnel](https://github.com/DooDesch-Mods/ScheduleOne-Personnel).
 
-![Version](https://img.shields.io/badge/version-1.0.1-blue)
+![Version](https://img.shields.io/badge/version-1.4.0-blue)
 ![Game](https://img.shields.io/badge/game-Schedule%20I-purple)
 ![MelonLoader](https://img.shields.io/badge/MelonLoader-0.7.3+-green)
-![Sideload](https://img.shields.io/badge/Sideload-1.36.0+-yellow)
-![Personnel](https://img.shields.io/badge/Personnel-2.5.0+-yellow)
+![Sideload](https://img.shields.io/badge/Sideload-1.37.0+-yellow)
+![Personnel](https://img.shields.io/badge/Personnel-2.9.2+-yellow)
 ![SideHustle](https://img.shields.io/badge/Side%20Hustle-optional-lightgrey)
 
 ![NPC Cards](https://raw.githubusercontent.com/DooDesch-Mods/ScheduleOne-NpcCards/main/docs/img/header.jpg)
@@ -63,13 +63,13 @@ The mod talks to `personify.doomods.com` only:
 ## Requirements
 
 - MelonLoader 0.7.3+
-- [Sideload](https://github.com/DooDesch-Mods/ScheduleOne-Sideload) 1.36.0+
-- [Personnel](https://github.com/DooDesch-Mods/ScheduleOne-Personnel) 2.5.0+
+- [Sideload](https://github.com/DooDesch-Mods/ScheduleOne-Sideload) 1.37.0+
+- [Personnel](https://github.com/DooDesch-Mods/ScheduleOne-Personnel) 2.9.2+
 - [Side Hustle](https://github.com/DooDesch-Mods/ScheduleOne-SideHustle) (optional, for the menu gamemode)
 
 ## Languages
 
-English and German. Your own translation goes to `UserData/DooDesch/Localization/NpcCards/<code>.json`; the
+English, German, French, Spanish, Italian, Portuguese, Japanese and Chinese. The mod follows the game language (0.4.8) or your system language. Your own translation goes to `UserData/DooDesch/Localization/NpcCards/<code>.json`; the
 setting "Language" in the "DooDesch" preferences category picks the language.
 
 ## Community
