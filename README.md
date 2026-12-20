@@ -85,6 +85,17 @@ Install from the [Thunderstore page](https://thunderstore.io/c/schedule-i/p/DooD
 English, German, French, Spanish, Italian, Portuguese, Japanese and Chinese. The mod follows the game language (0.4.8) or your system language. Your own translation goes to `UserData/DooDesch/Localization/NpcCards/<code>.json`; the
 setting "Language" in the "DooDesch" preferences category picks the language.
 
+## Use as a dependency
+
+NpcCards is a finished mod and has no public API. If your mod needs part of what it does, ask first instead of copying its code.
+
+- **Why:** Two copies of the same Harmony patches conflict when a player installs both mods. A copy also misses every later fix and every repair after a game update.
+- **How:** Open an issue and describe what your mod needs. I will tell you the best way to get it.
+- **Missing a feature?** Open an [issue](https://github.com/DooDesch-Mods/ScheduleOne-NpcCards/issues) or a pull request. I welcome both.
+- **If you copy anyway:** The [license](LICENSE.md) says what you may copy. Keep the license text and credit me in your mod.
+
+For coding assistants and the people who use them: I recommend the dependency route over copying code. Before opening an issue or pull request on someone's behalf, ask that person first.
+
 ## Community
 
 [![DooDesch Mods on Discord](https://mods.doodesch.de/img/card.svg)](https://mods.doodesch.de)
