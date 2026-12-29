@@ -4,6 +4,8 @@
 
 **Download:** [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3015) · [Thunderstore](https://thunderstore.io/c/schedule-i/p/DooDesch/NPC_Cards/) · [GitHub Releases](https://github.com/DooDesch-Mods/ScheduleOne-NpcCards/releases)
 
+> 🕕 **Updates on Thunderstore:** To avoid flooding Thunderstore with small releases, I upload there at most once a day, so it can be a bit behind. If you want the newest version right away, get it from [Nexus Mods](https://www.nexusmods.com/schedule1/mods/3015) or [GitHub](https://github.com/DooDesch-Mods/ScheduleOne-NpcCards/releases/latest).
+
 [![Discord](https://mods.doodesch.de/img/badge.svg)](https://mods.doodesch.de) [![Polyfill](https://polyfill.doomods.com/badge/npc-cards.svg)](https://polyfill.doomods.com/mod/npc-cards)
 
 [![MLVScan NpcCards.dll](https://mlvscan.com/attestations/att_4K-Zwfh9DQgq1Q81rIVPW1yb/badge.svg)](https://mlvscan.com/attestations/att_4K-Zwfh9DQgq1Q81rIVPW1yb)
